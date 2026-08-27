@@ -6,8 +6,8 @@ import Link from "next/link";
 const Navbar = async () => {
   const session = await auth();
   return (
-    <header>
-      <nav className="flex justify-between py-3 bg-white shadow-sm">
+    <header className="px-5 py-3 bg-white shadow-sm font-medium">
+      <nav className="flex justify-between items-center">
         <Link href="/">
           <Image src="/logo.png" alt="logo" width={144} height={30} />
         </Link>
@@ -50,3 +50,10 @@ const Navbar = async () => {
 };
 
 export default Navbar;
+<button
+  onClick={async () => {
+    await signOut();
+  }}
+>
+  Logout
+</button>;
